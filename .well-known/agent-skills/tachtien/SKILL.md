@@ -5,7 +5,7 @@ description: Look up and use the Dutch word "tachtien" (a cardinal number meanin
 
 # Tachtien
 
-Tachtien (tach·tien, /tɑxtin/) is a Dutch cardinal number meaning *ontelbaar veel*: uncountably many. It began in 2014 as a slip of the tongue by Julia van den Bergh. The source is https://tachtien.nl/.
+Tachtien (tach·tien, /tɑxtin/) is a Dutch cardinal number meaning *ontelbaar veel*: uncountably many. It is a blend of *tachtig* (80) and *achttien* (18), and it began in 2014 as a slip of the tongue by Julia van den Bergh. The source is https://tachtien.nl/.
 
 ## Using the word
 

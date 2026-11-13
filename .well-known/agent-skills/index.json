@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Look up and use the Dutch word tachtien (ontelbaar veel) through the public Tachtien MCP server at https://mcp.tachtien.nl/mcp.",
       "url": "https://tachtien.nl/.well-known/agent-skills/tachtien/SKILL.md",
-      "digest": "sha256:f6168cc5fb099987ff22becfbbd8bf995ee405647628b509bc9bf2d1a68859b3"
+      "digest": "sha256:15054f120b7fa43b1238c98d5cd4380cf3f425f8764cffbba68f1f0ddb1f68e8"
     }
   ]
 }
